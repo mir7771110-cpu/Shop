@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Biz haqimizda - TechShop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <h1>TechShop</h1>
+  <nav>
+    <a href="index.html">Shop</a>
+    <a href="about.html">Biz haqimizda</a>
+    <a href="contact.html">Kontakt</a>
+    <a href="cart.html">🛒 Savat</a>
+    <button id="dark-mode-toggle">🌙</button>
+  </nav>
+</header>
+
+<main class="about">
+  <h2>Biz haqimizda</h2>
+  <p>TechShop – bu sizning barcha texnika va aksessuar ehtiyojlaringizni qondiradigan zamonaviy onlayn do‘kon. Bizning maqsadimiz mijozlarga sifatli mahsulotlarni tez va qulay yetkazib berishdir. Biz faqat original va kafolatlangan mahsulotlarni taklif qilamiz.</p>
+  
+  <p>Bizning assortimentimizda:</p>
+  <ul>
+    <li>Telefonlar va smartfonlar</li>
+    <li>Noutbuklar va planshetlar</li>
+    <li>Aksessuarlar (klaviatura, sichqoncha, quloqchin, powerbank)</li>
+    <li>Ofis va uy texnikasi</li>
+  </ul>
+
+  <p>Biz mijozlarimiz bilan doimiy aloqada bo‘lamiz. Siz bizga savol berishingiz yoki buyurtma holatini tekshirishingiz mumkin. Har bir mijozimiz biz uchun qadrli va biz xizmat sifatini doimo oshirib boramiz.</p>
+
+  <p>TechShop sizga qulay va xavfsiz xarid qilish imkoniyatini taqdim etadi. Mahsulotlarimizni tasvirlar va tafsilotlar bilan taqdim etamiz, shunda siz nimani sotib olayotganingizni bilasiz. Bizga ishonishingiz mumkin – bizning maqsadimiz sizni xursand qilish!</p>
+
+  <p>Bizning jamoamiz texnologiya sohasida tajribali mutaxassislardan iborat. Biz mijozlarning ehtiyojlarini tushunib, eng yangi mahsulotlarni tezkor yetkazib beramiz. Sizga eng yaxshi xizmatni taqdim etish – bizning ustuvor vazifamiz.</p>
+</main>
+
+<script>
+const darkBtn=document.getElementById("dark-mode-toggle");
+darkBtn.addEventListener("click",()=>{
+ document.body.classList.toggle("dark");
+ localStorage.setItem("dark",document.body.classList.contains("dark"));
+});
+if(localStorage.getItem("dark")==="true") document.body.classList.add("dark");
+</script>
+
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>TechnoShop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <h1>TechnoShop</h1>
+  <nav>
+    <a href="index.html">Shop</a>
+    <a href="about.html">Biz haqimizda</a>
+    <a href="contact.html">Kontakt</a>
+    <a href="cart.html">🛒 Savat <span id="cart-count">0</span></a>
+    <button id="dark-mode-toggle">🌙</button>
+  </nav>
+</header>
+
+<section class="controls">
+  <input type="text" id="search" placeholder="Mahsulot qidirish...">
+  <div class="cats">
+    <button onclick="filterCat('all')">Hammasi</button>
+    <button onclick="filterCat('telefon')">Telefon</button>
+    <button onclick="filterCat('noutbuk')">Noutbuk</button>
+    <button onclick="filterCat('aksessuar')">Aksessuar</button>
+    <button onclick="filterCat('texnika')">Texnika</button>
+  </div>
+</section>
+
+<main id="products"></main>
+
+<section class="reviews">
+  <h2>Mijozlar fikri</h2>
+  <div class="review">⭐️⭐️⭐️⭐️⭐️ Juda zo‘r xizmat!</div>
+  <div class="review">⭐️⭐️⭐️⭐️ Tez yetkazib berildi</div>
+  <div class="review">⭐️⭐️⭐️⭐️⭐️ Sifatli mahsulot</div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
